@@ -1,0 +1,2 @@
+# pythonprojects
+just for study
